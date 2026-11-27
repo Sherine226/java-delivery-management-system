@@ -1,4 +1,10 @@
-.idea/
+# Compiled files
+*.class
 out/
+
+# IntelliJ files
+.idea/
 *.iml
+
+# macOS files
 .DS_Store
